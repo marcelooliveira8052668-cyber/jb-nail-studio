@@ -1,0 +1,4 @@
+JB NAIL STUDIO — versão 3, protótipo local
+Abra index.html para testar com dados fictícios. A instalação como PWA requer HTTPS. Não publique dados de clientes.
+Calendário mensal, sugestões de horários livres, recorrência semanal, expediente, bloqueios, estoque, relatórios e backup JSON local sem criptografia.
+PENDÊNCIAS: autenticação, banco de dados, backup seguro, testes e validação com a profissional. Não inserir fichas clínicas ou dados reais. Não há sincronização nem login. WhatsApp abre mensagens para envio manual.

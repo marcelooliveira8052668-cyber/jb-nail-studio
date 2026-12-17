@@ -2,7 +2,52 @@
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#956477"><link rel="manifest" href="manifest.webmanifest"><title>JB Nail Studio | Agenda</title>
 <style>
 :root{--rose:#805064;--ink:#392e34;--bg:#faf6f3;--line:#e9dcd9}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px system-ui,sans-serif}header{padding:24px 20px;background:#fff;border-bottom:1px solid var(--line);text-align:center}h1{font: bold 30px Georgia;margin:0}header p{margin:5px;color:var(--rose)}main{max-width:650px;margin:auto;padding:16px}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px}h2{font-size:21px;margin:0 0 14px}label{display:grid;gap:6px;font-weight:600;margin-bottom:14px}input,button{font:inherit;min-height:46px;border-radius:10px}input{width:100%;min-width:0;padding:10px;border:1px solid #cbb9c0;color:var(--ink);background:white}button{border:0;background:var(--rose);color:white;padding:10px 16px;cursor:pointer;font-weight:600}button.secondary{background:#f0e5e9;color:var(--ink)}button.danger{background:#fff0f0;color:#963838}button:focus-visible,input:focus-visible{outline:3px solid #aa7690;outline-offset:2px}.row{display:flex;gap:8px;align-items:center}.row>*{flex:1;min-width:0}.wide{width:100%}.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;margin:12px 0}.calendar button{padding:5px 0;min-height:48px;background:#f8f3f5;color:var(--ink);font-weight:500}.calendar button.selected{background:var(--rose);color:white}.calendar small{display:block;font-size:10px}.calendar .weekday{font-size:12px;color:#76636c}.month{text-align:center;font-weight:700}.nav button{flex:0 0 48px}.appointment{border-top:1px solid var(--line);padding:14px 0;display:grid;gap:7px}.appointment strong{font-size:19px;overflow-wrap:anywhere}.time{color:var(--rose);font-weight:700}.muted{color:#76636c;font-size:14px}.message{padding:10px;background:#fff0e5;border-radius:8px;color:#783f24}.success{color:#356548;background:#edf7ef}footer{text-align:center;padding:10px 20px 25px;color:#76636c;font-size:12px} [hidden]{display:none!important}@media(min-width:550px){.appointment{grid-template-columns:1fr auto;align-items:center}.appointment .actions{grid-column:2;grid-row:1/5}.appointment>button{grid-column:1/-1}}
+
+/* Aviso comercial: fechado por padrão para não atrapalhar a rotina da agenda. */
+.offer{margin:0 0 16px;border:1px solid #dfcbd4;border-radius:14px;background:#fff8fa;overflow:hidden}
+.offer summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;min-height:56px;padding:12px 14px;color:var(--rose);font-weight:700}
+.offer summary::-webkit-details-marker{display:none}
+.offer summary:focus-visible{outline:3px solid #aa7690;outline-offset:-3px}
+.offer .offer-icon{display:grid;place-items:center;flex:0 0 32px;height:32px;border-radius:50%;background:#f0e5e9;font-size:19px}
+.offer .offer-title{flex:1;line-height:1.3}
+.offer .offer-title small{display:block;color:#76636c;font-size:12px;font-weight:500;margin-top:3px}
+.offer .offer-arrow{font-size:18px;transition:transform .15s}
+.offer[open] .offer-arrow{transform:rotate(180deg)}
+.offer-body{padding:0 16px 16px;border-top:1px solid #eadce2;line-height:1.55;font-size:15px}
+.offer-body h2{font: bold 21px Georgia;margin:16px 0 8px;color:var(--ink)}
+.offer-body p{margin:10px 0}
+.offer-price{font-size:25px;font-weight:750;color:var(--rose)}
+.offer-body ul{padding-left:21px;margin:8px 0 12px}
+.offer-body li{margin:5px 0}
+.offer-contact{display:block;text-align:center;padding:12px 14px;border-radius:10px;background:var(--rose);color:#fff;text-decoration:none;font-weight:650}
+.offer-contact:focus-visible{outline:3px solid #aa7690;outline-offset:2px}
+.offer .offer-note{font-size:13px;color:#76636c}
+@media(prefers-reduced-motion:reduce){.offer .offer-arrow{transition:none}}
 </style></head><body><header><h1>JB Nail Studio</h1><p>Minha agenda de clientes</p></header><main>
+<!-- Proposta de lançamento JB Nail Studio. Abre e fecha sem alterar os agendamentos. -->
+<details class="offer">
+  <summary><span class="offer-icon" aria-hidden="true">✉</span><span class="offer-title">Uma mensagem especial para você<small>Conheça as vantagens da sua agenda personalizada</small></span><span class="offer-arrow" aria-hidden="true">⌄</span></summary>
+  <div class="offer-body">
+    <h2>Olá! Seja bem-vinda à sua nova agenda.</h2>
+    <p>Preparei a agenda JB Nail Studio pensando na sua rotina: organizar clientes, horários e recebimentos de um jeito simples, direto pelo celular.</p>
+    <p>Quero que você experimente durante <strong>um mês gratuitamente, sem compromisso</strong>. Use com calma e veja se ela facilita o seu dia a dia.</p>
+    <p>Como uma das primeiras pessoas a conhecer o sistema, você terá uma condição especial de lançamento:</p>
+    <p class="offer-price">R$ 149,90</p>
+    <p class="offer-note">Pagamento único pela implantação da agenda, somente se você gostar e decidir contratar. Nenhuma cobrança automática.</p>
+    <ul>
+      <li>Agenda personalizada com o nome JB Nail Studio.</li>
+      <li>Instalação acompanhada no seu celular.</li>
+      <li>Endereço exclusivo vinculado à MOSS Digital, após configuração.</li>
+      <li>Seis meses de garantia de correção de defeitos nas funções contratadas, além dos direitos legais aplicáveis.</li>
+      <li>Hospedagem e suporte incluídos nos primeiros seis meses após a entrega, sem mensalidade. Qualquer cobrança futura será combinada antes.</li>
+    </ul>
+    <p>A MOSS Digital cuida da parte técnica e da administração do sistema, para você focar no seu trabalho. Os agendamentos desta versão ficam no próprio navegador do seu aparelho, sem sincronização com outros dispositivos.</p>
+    <p class="offer-note">Durante o teste, use dados fictícios até que o backup e a proteção dos registros estejam preparados. Não limpe os dados do navegador.</p>
+    <p>Espero que goste! Foi um prazer preparar essa agenda especialmente para você. — Marcelo, MOSS Digital</p>
+    <a class="offer-contact" href="https://wa.me/5511942038103?text=Ol%C3%A1%2C%20Marcelo%21%20Vi%20a%20proposta%20da%20agenda%20JB%20Nail%20Studio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer">Conversar com Marcelo</a>
+  </div>
+</details>
+
 <div class="panel"><div class="row nav"><button id="prev" class="secondary" aria-label="Mês anterior">‹</button><div class="month" id="month"></div><button id="next" class="secondary" aria-label="Próximo mês">›</button></div><div class="calendar" id="calendar"></div><button class="secondary wide" id="today">Ir para hoje</button></div>
 <div class="panel"><h2 id="dayTitle">Atendimentos</h2><div id="list"></div><button id="new" class="wide">+ Agendar cliente</button></div>
 <details class="panel" open><summary style="font-weight:700;cursor:pointer">Meu faturamento</summary><p class="muted" id="revenueMonth"></p><div class="row"><div><small>Recebido no dia selecionado</small><h2 id="dayRevenue">R$ 0,00</h2></div><div><small>Recebido no mês exibido</small><h2 id="monthRevenue">R$ 0,00</h2></div></div><p id="expectedRevenue" class="muted"></p><p class="muted">O recebido é agrupado pela data do atendimento. Marque como recebido somente após o pagamento.</p></details><form class="panel" id="form" hidden><h2 id="formTitle">Novo agendamento</h2><label>Nome da cliente<input id="name" maxlength="100" required placeholder="Digite o nome" list="names" autocomplete="off"><datalist id="names"></datalist></label><label>Data<input id="date" type="date" required></label><div class="row"><label>Horário de início<input id="time" type="time" required></label><label>Duração (minutos)<input id="duration" type="number" inputmode="numeric" min="1" max="1440" step="1" required placeholder="Ex.: 90"></label></div><p class="muted">30 min = meia hora · 60 min = 1 hora · 90 min = 1h30</p><label>Valor do atendimento (R$)<input id="price" type="number" inputmode="decimal" min="0" max="999999" step="0.01" placeholder="Ex.: 80,00"></label><label style="display:flex;align-items:center"><input id="paid" type="checkbox" style="width:22px;min-height:22px"> Pagamento recebido</label><p id="preview" class="time" aria-live="polite"></p><p id="error" class="message" role="alert" hidden></p><button class="wide" type="submit">Salvar agendamento</button><button type="button" id="cancel" class="secondary wide" style="margin-top:8px">Voltar sem salvar</button></form>
